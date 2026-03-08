@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /Users/herald/Projects/stock_agent*)",
+      "Read",
+      "Write"
+    ]
+  }
+}
